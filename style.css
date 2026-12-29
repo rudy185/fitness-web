@@ -79,3 +79,13 @@ footer{
         grid-template-columns: 1fr 1fr 1fr;
     }
 }
+
+button {
+    background-color: #d9480f;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
