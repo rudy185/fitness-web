@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: "Microsoft YaHei","PingFang SC",sans-serif;
+    line-height:1.6;
+    color: #1f2933;
+    background-color: #f5f7fa;
+}
+
+header{
+    backround-color: #1f2933;
+    color: #ffffff;
+    padding: 12px 20px;
+}
+
+header p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul{
+    list-style: none;
+    margin: 8px 0 0;;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: #ffb347;
+}
+
+main{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+main a{
+    color: #d9480f;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
