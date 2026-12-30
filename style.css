@@ -89,3 +89,9 @@ button {
     font-size: 16px;
     cursor: pointer;
 }
+
+.filters{
+    display: felx;
+    gap: 8px;
+    margin: 16px 0;
+}

@@ -21,11 +21,21 @@
 
     <main>
       <h1>动作</h1>
-      <p>这里将展示肌肉部位图，点击肌肉就能看到对应的训练动作。</p>
+      <p>选择一个部位，查看对应的训练动作。</p>
+
+      <div class="filters">
+        <button data-muscle="全部">全部</button>
+        <button data-muscle="胸部">胸部</button>
+        <button data-muscle="背部">背部</button>
+        <button data-muscle="腿部">腿部</button>
+      </div>
+
+      <ul id="exercise-list"></ul>
     </main>
 
     <footer>
       <p>本站内容仅供参考，不替代医生或教练的建议。</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
