@@ -94,4 +94,5 @@ button {
     display: felx;
     gap: 8px;
     margin: 16px 0;
+    flex-wrap: wrap;
 }
