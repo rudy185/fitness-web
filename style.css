@@ -91,8 +91,59 @@ button {
 }
 
 .filters{
-    display: felx;
+    display: flex;
     gap: 8px;
     margin: 16px 0;
     flex-wrap: wrap;
+}
+
+.filters button {
+    background-color: #e5e7eb;
+    color: #2f2933;
+}
+
+.filters button.active {
+    background-color: #d9480f;
+    color: #ffffff;
+}
+
+#exercise-list {
+    list-style:none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.exercise-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.exercise-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background-color: #f3f4f6;
+    color: #4b556b;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+@media (min-width: 700px) {
+    #exercise-list {
+        grid-template-columns: 1fr 1fr ;
+    }
 }
