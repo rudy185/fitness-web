@@ -17,12 +17,14 @@ function showExercises(muscle) {
             const item = document.createElement("li");
             item.className = "exercise-card";
             item.innerHTML = `
+              <a class="exercise-card-link" href="exercise-detail.html?id=${exercise.id}">
                 <h3>${exercise.name}</h3>
                 <div class="exercise-tags">
                     <span class="tag">${exercise.muscle}</span>
                     <span class="tag">${exercise.equipment}</span>
                     <span class="tag">${exercise.level}</span>
                 </div>
+              </a>
             `;
             list.appendChild(item);
         }
