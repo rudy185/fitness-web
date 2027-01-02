@@ -33,6 +33,31 @@
         <button data-muscle="腿部">腿部</button>
         <button data-muscle="臀部">臀部</button>
       </div>
+
+      <div class="sub-filters">
+        <label>
+          器械：
+          <select id="equipment-filter">
+            <option value="全部">全部</option>
+            <option value="自重">自重</option>
+            <option value="哑铃">哑铃</option>
+            <option value="杠铃">杠铃</option>
+            <option value="绳索">绳索</option>
+            <option value="器械">器械</option>
+          </select>
+        </label>
+
+      <label>
+        难度：
+        <select id="level-filter">
+          <option value="全部"> 全部</option>
+          <option value="初级"> 初级</option>
+          <option value="中级"> 中级</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="result-count" class="result-count"></p>
       <ul id="exercise-list"></ul>
     </main>
 
