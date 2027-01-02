@@ -2,8 +2,8 @@
 <html lang="zh">
   <head>
     <meta charset="UTF-8">
-    <meta name=""viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet"href="style.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>计划 - 我的健身网页</title>
   </head>
   <body>
@@ -20,12 +20,19 @@
     </header>
 
     <main>
-      <h1>计划</h1>
-      <p>这里将根据你的目标训练计划，并记录每次训练。</p>
+      <h1>训练计划</h1>
+      <p>选一套适合你的计划，切换查看每天的训练安排。</p>
+
+      <div id="plan-list" class="plan-list"></div>
+      <div id="plan-detail"></div>
     </main>
 
     <footer>
       <p>本站内容仅供参考，不替代医生或教练的建议。</p>
     </footer>
+    <script src="exercises-data.js"></script>
+    <script src="plans-data.js"></script>
+    <script src="plans.js"></script>
   </body>
 </html>
+
