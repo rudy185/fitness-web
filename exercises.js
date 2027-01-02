@@ -3,6 +3,7 @@ const buttons = document.querySelectorAll(".filters button");
 const equipmentSelect = document.querySelector("#equipment-filter");
 const levelSelect = document.querySelector("#level-filter");
 const resultCount = document.querySelector("#result-count");
+const muscleGroups = document.querySelectorAll(".muscle-group");
 
 let currentMuscle = "全部";
 
@@ -20,6 +21,13 @@ function showExercises() {
         }
     }
 
+    for (const group of muscleGroups) {
+        if (group.dataset.muscle === currentMuscle) {
+            group.classList.add("active");
+        } else {
+            group.classList.remove("active");
+        }
+    }
 
 let count = 0;
 
@@ -58,6 +66,18 @@ for (const button of buttons) {
         currentMuscle = button.dataset.muscle;
         showExercises();
     })
+}
+
+for (const group of muscleGroups) {
+    group.addEventListener("click", function () {
+        const muscle = group.dataset.muscle;
+        if (currentMuscle === muscle) {
+            currentMuscle = "全部";
+        } else {
+            currentMuscle = muscle;
+        }
+        showExercises();
+    });
 }
 
 equipmentSelect.addEventListener("change", showExercises);

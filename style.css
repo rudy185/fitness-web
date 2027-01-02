@@ -244,3 +244,53 @@ button {
     text-align: center;
     color: #6b7280;
 }
+
+.muscle-map-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.muscle-maps {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.muscle-figure {
+    flex: 1;
+    max-width: 190px;
+    text-align: center;
+}
+
+.muscle-figure svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.muscle-figure p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.body-base {
+    fill: #e2e8f0;
+}
+
+.muscle-group {
+    fill: #94a3b8;
+    cursor: pointer;
+    transition: fill 0.15s;
+}
+
+.muscle-group:hover {
+    fill: #fb923c;
+}
+
+.muscle-group.active {
+    fill: #d9480f;
+}
